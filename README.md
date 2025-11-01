@@ -1,6 +1,5 @@
 # CrediYA 🚀💳
 
-[![Actions Status](https://img.shields.io/github/actions/workflow/status/urfavsebxs/CrediYa/ci.yml?branch=master)](https://github.com/urfavsebxs/CrediYa/actions)
 [![Último commit](https://img.shields.io/github/last-commit/urfavsebxs/CrediYa)](https://github.com/urfavsebxs/CrediYa/commits)
 [![Tamaño del repo](https://img.shields.io/github/repo-size/urfavsebxs/CrediYa)](https://github.com/urfavsebxs/CrediYa)
 [![Lenguaje](https://img.shields.io/github/languages/top/urfavsebxs/CrediYa)](https://github.com/urfavsebxs/CrediYa)
